@@ -1,0 +1,14 @@
+# Build artifacts & local files
+bin/
+*.out
+
+# Local env / secrets
+.env
+
+# Tests (not needed in the image)
+**/*_test.go
+
+# Local-only infra & docs
+deployments/
+README.md
+Makefile
